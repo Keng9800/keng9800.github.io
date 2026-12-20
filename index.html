@@ -34,4 +34,91 @@
   .label { font-size:13.5px; color:var(--muted); margin-top:6px; line-height:1.4; }
   .role { margin-bottom:32px; }
   .role:last-child { margin-bottom:0; }
-  .date {
+  .date { font-size:13px; font-weight:600; color:var(--rust); text-transform:uppercase; letter-spacing:.04em; }
+  .role h3 { font-family:'Fraunces',serif; font-size:18px; font-weight:700; margin:4px 0 0; }
+  .org { font-size:14.5px; color:var(--muted); margin:2px 0 10px; }
+  ul { margin:0; padding-left:20px; font-size:15px; line-height:1.7; }
+  li { margin-bottom:6px; }
+  .edu h3 { font-family:'Fraunces',serif; font-size:17px; font-weight:700; margin:0; }
+  .skill-row { margin-bottom:12px; font-size:15px; line-height:1.7; }
+  .skill-row b { color:var(--rust); }
+  .contact-text { font-size:16px; margin-bottom:20px; max-width:640px; }
+  .contact-buttons { display:flex; flex-wrap:wrap; gap:12px; }
+  .btn-outline { display:inline-block; padding:10px 20px; border-radius:8px; border:1.5px solid var(--rust); color:var(--rust); font-weight:600; font-size:14.5px; }
+  .btn-outline:hover { background:var(--rust); color:#fff; text-decoration:none; }
+  footer { text-align:center; font-size:13px; color:var(--muted); padding:32px 24px 48px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img class="avatar" alt="Ken Galanaugh" src="photo.jpg">
+  <h1>Ken Galanaugh</h1>
+  <p class="tagline">Enterprise Sales Executive &middot; Cloud, Data Platform &amp; AI Solutions</p>
+  <nav class="pillbar">
+    <a href="#highlights">Highlights</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<div class="wrap">
+  <section class="intro"><p>Enterprise sales executive with over 15 years of experience and sustained quota achievement, closing complex, multimillion-dollar deals across Fortune 500, public-sector and global accounts. Broad expertise across cloud infrastructure, hybrid cloud, data platform, database, software and AI solutions, with the technical fluency to lead credible discovery and direct solution architects and specialists. Builds CIO and C-level relationships and business cases that hold up with senior customer leaders and finance.</p><a class="btn-primary" href="#contact">Get in touch</a></section>
+  <section id="highlights"><h2>Highlights</h2><div class="highlights">
+      <div class="stat"><div class="num">$15.2M+</div><div class="label">New-logo contract value closed</div></div>
+      <div class="stat"><div class="num">109-122%</div><div class="label">Of consumption quota, FY22-FY25</div></div>
+      <div class="stat"><div class="num">152%</div><div class="label">Average of plan at IBM, 2015-2017</div></div>
+  </div></section>
+  <section id="experience"><h2>Experience</h2>
+    <div class="role">
+      <div class="date">2020 - 2026</div>
+      <h3 class="">Data Platform Sales Executive, Large Enterprise &amp; State and Local Government</h3>
+      <div class="org">Oracle Corporation</div>
+      <ul>
+        <li>Owned territory business plan, forecast and account strategy for data platform, database, AI and cloud infrastructure revenue across large enterprise, SLED and bi-state agency accounts.</li>
+        <li>Delivered $1.19M in consumption growth against a $1M quota in FY25 (119%) and secured $5M in bookings, positioning New Jersey as a top-two revenue-producing territory in the Northeast.</li>
+        <li>Exceeded a progressively higher quota every year from FY22 through FY25 (109%, 122%, 114%, 119%).</li>
+        <li>Closed 12 new-logo accounts totaling $15.2M+ in contract value, plus over $3M in consulting contract value; grew new bookings an average of 48% year over year, FY21-FY25.</li>
+        <li>Led migration of seven mission-critical workloads to a hybrid cloud model and a statewide agency's cloud and SaaS integration, directing architects and specialists from discovery through close.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="date">2018 - 2020</div>
+      <h3 class="">Technology Sales Specialist, Cloud, DevOps &amp; Open Source</h3>
+      <div class="org">Oracle Corporation</div>
+      <ul>
+        <li>Specialist overlay driving existing, net-new and expansion revenue across Metro NYC, New Jersey and Eastern Pennsylvania in hybrid cloud, DevOps and open source.</li>
+        <li>Sold consultatively across financial services, insurance, telecommunications and pharmaceuticals; achieved 125% of contract renewals in 2019-2020.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="date">2015 - 2018</div>
+      <h3 class="">Hybrid Cloud Portfolio Specialist</h3>
+      <div class="org">IBM Corporation</div>
+      <ul>
+        <li>Exceeded plan every year, averaging 152% of plan on new business from 2015 to 2017; closed a $10.4M contract in 2018, the largest deal on record for the territory.</li>
+        <li>Landed a $2.7M hybrid cloud rollout in an account stagnant for several years and developed over $30M in software and services pipeline.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="date">Earlier Career</div>
+      <h3 class="">Senior Solutions Consultant / Account Executive</h3>
+      <div class="org">Databank, MTS Software Solutions, DSI Solutions</div>
+      <ul>
+        <li>Built pipeline from scratch, converted proof-of-concept wins into national rollouts and grew a last-place territory to over $1M in 15 months.</li>
+      </ul>
+    </div>
+  </section>
+  <section id="education"><h2>Education</h2><div class="edu"><h3>Bachelor of Science, Marketing</h3><div class="org">Monmouth University</div></div></section>
+  <section id="skills"><h2>Skills</h2>
+    <div class="skill-row"><b>Sales &amp; Account Management:</b> Enterprise Sales, Large Enterprise Account Management, SLED Sales, Complex Deal Negotiation, Strategic Account Planning</div>
+    <div class="skill-row"><b>Technology:</b> Cloud &amp; Hybrid Cloud Infrastructure, Data Platform &amp; Database, AI Solutions, Consumption-Based Revenue Models</div>
+    <div class="skill-row"><b>Execution:</b> CRM Forecasting &amp; Pipeline Management, Executive &amp; CIO Relationship Building, TCO / ROI Business Cases, Channel Partners, Resellers &amp; ISVs</div>
+  </section>
+  <section id="contact"><h2>Contact</h2>
+    <p class="contact-text">Open to enterprise account management and sales leadership roles across cloud, data platform and AI, commutable to the NJ/NYC metro area or fully remote.</p>
+    <div class="contact-buttons"><a class="btn-outline" href="mailto:ken.galanaugh@gmail.com">Email</a><a class="btn-outline" href="https://www.linkedin.com/in/kengalanaugh/" target="_blank" rel="noopener">LinkedIn</a></div>
+  </section>
+</div>
+<footer>&copy; 2026 Ken Galanaugh</footer>
+</body>
+</html>
